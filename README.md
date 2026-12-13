@@ -62,4 +62,4 @@ Python 3 · VS Code · PyCharm · Git and GitHub
 ## Author
 
 **Daniel Camargo Moreira** – Computing student at Bath Spa University (GBS Stratford, London)
-[GitHub](https://github.com/Dcm1981) · [LinkedIn](https://www.linkedin.com/in/daniel-moreira-465417a7)
+[GitHub](https://github.com/Dcm1981) · [LinkedIn](https://www.linkedin.com/in/daniel-camargo-moreira-465417a7)
